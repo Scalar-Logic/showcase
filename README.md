@@ -64,6 +64,8 @@ Alltagspfad is currently in alpha.
 
 logicOS brings team members and AI agents into a single interface. It is designed as one shared workspace for communication, documents, tasks and business processes, so that people and agents can work with the same information.
 
+logicOS builds on [Macro](https://github.com/macro-inc/macro), an open-source workspace licensed under AGPL-3.0, and extends it with our own ERP integration and agent workflows.
+
 logicOS is currently in development. Our focus is on bringing ERP processes into this workspace, for example by referring to an invoice in a conversation and tracing where it was discussed.
 
 > **Screenshot placeholder:** A screenshot of logicOS will be added here.
@@ -113,7 +115,7 @@ Scalar Logic ist ein Softwareunternehmen aus Deutschland, gegründet am 1. Oktob
 
 - **Happs:** Web- und iOS-App für Haushalte mit Wochenplanung, Rezepten und gemeinsamer Einkaufsliste. Die native iOS-App befindet sich in Entwicklung. Persönliche Gesundheitsdaten bleiben auf dem Gerät.
 - **Alltagspfad:** Einfacher Alltagsbegleiter für ältere Menschen, ihre Angehörigen und Pflegeeinrichtungen, derzeit in der Alpha-Phase.
-- **logicOS:** Eine gemeinsame Oberfläche für Team und KI-Agenten, derzeit in Entwicklung.
+- **logicOS:** Eine gemeinsame Oberfläche für Team und KI-Agenten auf Basis des Open-Source-Projekts Macro (AGPL-3.0), derzeit in Entwicklung.
 - **ERP-Systeme:** Maßgeschneiderte ERP-Systeme für Handwerks- und Mittelstandsbetriebe, darunter unser Produkt Handwerkules für das Handwerk.
 
 Wir arbeiten mit SwiftUI, TypeScript, Cloudflare Workers, D1 und R2 sowie KI-Agenten. Alle Screenshots zeigen Beispieldaten. Dieses Repository enthält keinen Quellcode unserer Produkte.
