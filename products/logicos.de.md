@@ -44,6 +44,10 @@ Das meiste davon ist Übertragen von einer Stelle zur nächsten. In logicOS folg
 - Verschlüsselte Ablage für Zugänge, die jede Anzeige protokolliert
 - Ein Posteingang für Nachrichten aus Portal, E-Mail und Website
 
+## Nächste Ausbaustufe
+
+Auf logicOS bauen wir einen gemeinsamen Arbeitsbereich für unser Team und unsere KI-Agenten auf. Er basiert auf [Macro](https://github.com/macro-inc/macro), einem quelloffenen Arbeitsbereich unter der Lizenz AGPL-3.0, und verbindet Chat, Dokumente und Aufgaben mit den Einträgen in logicOS. Er ist in Entwicklung und nur für den internen Gebrauch.
+
 ## Was es nicht tut
 
 - Es ist kein Produkt zum Selbstbuchen. Ob es zu einem anderen Betrieb passt, klären wir zuerst im Gespräch.

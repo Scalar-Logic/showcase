@@ -44,6 +44,10 @@ Most of that is copying things from one place to another. In logicOS, these step
 - An encrypted store for passwords that logs every time one is viewed
 - One inbox for messages from the portal, email and website
 
+## Next stage
+
+We are building a shared workspace for our team and our AI agents on top of logicOS. It is based on [Macro](https://github.com/macro-inc/macro), an open source workspace licensed under AGPL-3.0, and connects chat, documents and tasks with the records in logicOS. It is in development and for internal use only.
+
 ## What it doesn't do
 
 - It is not a product to sign up for online. Whether it fits another business is something we discuss first.
