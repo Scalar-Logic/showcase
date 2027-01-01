@@ -55,4 +55,4 @@ For a small business that is an opportunity with a lot of reading attached. New 
 
 [Back to overview](../README.md) · Next: [Zuschusslogic](zuschusslogic.md)
 
-<sub>The pictures are illustrations or example views. Every person, business and figure in them is invented. © 2027 Scalar Logic. All rights reserved.</sub>
+<sub>The pictures are illustrations or example views. Every person, business and figure in them is invented. Some of the pictures were created with AI. Text, design and logo © 2027 Scalar Logic. No licence to reuse the content is granted.</sub>

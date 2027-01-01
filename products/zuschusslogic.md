@@ -54,4 +54,4 @@ The order of things matters as well. Some programmes only accept an application 
 
 [Back to overview](../README.md) · Next: [logicOS](logicos.md)
 
-<sub>The pictures are illustrations or example views. Every person, business and figure in them is invented. © 2027 Scalar Logic. All rights reserved.</sub>
+<sub>The pictures are illustrations or example views. Every person, business and figure in them is invented. Some of the pictures were created with AI. Text, design and logo © 2027 Scalar Logic. No licence to reuse the content is granted.</sub>

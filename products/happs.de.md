@@ -54,4 +54,4 @@ Es ist der kleinste Papierkram in diesem Repository, aber er kommt jeden Tag wie
 
 [Zur Übersicht](../README.de.md) · Weiter: [Handwerkules](handwerkules.de.md)
 
-<sub>Die Bilder sind Illustrationen oder Beispielansichten. Alle Personen, Betriebe und Zahlen darin sind erfunden. © 2027 Scalar Logic. Alle Rechte vorbehalten.</sub>
+<sub>Die Bilder sind Illustrationen oder Beispielansichten. Alle Personen, Betriebe und Zahlen darin sind erfunden. Einige der Bilder wurden mit KI erstellt. Texte, Gestaltung und Logo © 2027 Scalar Logic. Eine Lizenz zur Weiterverwendung wird nicht erteilt.</sub>

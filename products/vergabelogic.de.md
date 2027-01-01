@@ -55,4 +55,4 @@ Für kleine Betriebe ist das eine Chance, die viel Lesearbeit mitbringt. Laufend
 
 [Zur Übersicht](../README.de.md) · Weiter: [Zuschusslogic](zuschusslogic.de.md)
 
-<sub>Die Bilder sind Illustrationen oder Beispielansichten. Alle Personen, Betriebe und Zahlen darin sind erfunden. © 2027 Scalar Logic. Alle Rechte vorbehalten.</sub>
+<sub>Die Bilder sind Illustrationen oder Beispielansichten. Alle Personen, Betriebe und Zahlen darin sind erfunden. Einige der Bilder wurden mit KI erstellt. Texte, Gestaltung und Logo © 2027 Scalar Logic. Eine Lizenz zur Weiterverwendung wird nicht erteilt.</sub>

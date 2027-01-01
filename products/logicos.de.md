@@ -53,4 +53,4 @@ Das meiste davon ist Übertragen von einer Stelle zur nächsten. In logicOS folg
 
 [Zur Übersicht](../README.de.md) · Weiter: [ERP nach Maß](custom-erp.de.md)
 
-<sub>Die Bilder sind Illustrationen oder Beispielansichten. Alle Personen, Betriebe und Zahlen darin sind erfunden. © 2027 Scalar Logic. Alle Rechte vorbehalten.</sub>
+<sub>Die Bilder sind Illustrationen oder Beispielansichten. Alle Personen, Betriebe und Zahlen darin sind erfunden. Einige der Bilder wurden mit KI erstellt. Texte, Gestaltung und Logo © 2027 Scalar Logic. Eine Lizenz zur Weiterverwendung wird nicht erteilt.</sub>

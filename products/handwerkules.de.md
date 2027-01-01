@@ -60,4 +60,4 @@ Auch für die Rechnung selbst ändern sich die Regeln. Seit dem 1. Januar 2027 m
 
 [Zur Übersicht](../README.de.md) · Weiter: [Vergabelogic](vergabelogic.de.md)
 
-<sub>Die Bilder sind Illustrationen oder Beispielansichten. Alle Personen, Betriebe und Zahlen darin sind erfunden. © 2027 Scalar Logic. Alle Rechte vorbehalten.</sub>
+<sub>Die Bilder sind Illustrationen oder Beispielansichten. Alle Personen, Betriebe und Zahlen darin sind erfunden. Einige der Bilder wurden mit KI erstellt. Texte, Gestaltung und Logo © 2027 Scalar Logic. Eine Lizenz zur Weiterverwendung wird nicht erteilt.</sub>

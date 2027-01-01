@@ -169,4 +169,4 @@ Die meisten unserer Webprodukte sind in TypeScript geschrieben und laufen auf Cl
 
 [scalarlogic.de](https://scalarlogic.de) · [Schreiben Sie uns](https://scalarlogic.de/kontakt)
 
-<sub>Die Bilder sind Illustrationen, alle Betriebe, Bekanntmachungen, Programme und Fristen darin sind erfunden. Keines unserer Produkte verspricht einen Auftrag oder eine Förderung, und keines ersetzt eine Rechts- oder Förderberatung. Bilder und Texte © 2027 Scalar Logic. Alle Rechte vorbehalten.</sub>
+<sub>Die Bilder sind Illustrationen, alle Betriebe, Bekanntmachungen, Programme und Fristen darin sind erfunden. Keines unserer Produkte verspricht einen Auftrag oder eine Förderung, und keines ersetzt eine Rechts- oder Förderberatung. Einige der Bilder wurden mit KI erstellt. Texte, Gestaltung und Logo © 2027 Scalar Logic. Eine Lizenz zur Weiterverwendung wird nicht erteilt.</sub>

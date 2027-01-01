@@ -169,4 +169,4 @@ Most of our web products are written in TypeScript and run on Cloudflare Workers
 
 [scalarlogic.de](https://scalarlogic.de) · [Write to us](https://scalarlogic.de/kontakt)
 
-<sub>The pictures are illustrations. Every business, notice, programme and deadline in them is invented. None of our products promises a contract or a grant, and none replaces legal or funding advice. Images and text © 2027 Scalar Logic. All rights reserved.</sub>
+<sub>The pictures are illustrations. Every business, notice, programme and deadline in them is invented. None of our products promises a contract or a grant, and none replaces legal or funding advice. Some of the pictures were created with AI. Text, design and logo © 2027 Scalar Logic. No licence to reuse the content is granted.</sub>

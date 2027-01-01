@@ -48,10 +48,10 @@ Vielen Betrieben hilft dabei Standardsoftware. Manchen nicht, weil sie anders ar
 
 - Es muss kein großes System sein. Wir bauen auch kleine Werkzeuge für eine einzelne Aufgabe.
 - Es ersetzt weder die Buchführung noch das Steuerbüro.
-- Es muss nicht von uns betrieben werden. Nach vollständiger Zahlung erhält er den Quellcode und die ausschließlichen Rechte an den Teilen, die nur für ihn gebaut wurden. Für unsere wiederverwendbaren Bausteine erhält er ein Nutzungsrecht. Maßgeblich ist das Angebot.
+- Es muss nicht von uns betrieben werden. Nach vollständiger Zahlung erhält der Betrieb den Quellcode und die ausschließlichen Rechte an den Teilen, die nur für ihn gebaut wurden. Für unsere wiederverwendbaren Bausteine erhält er ein Nutzungsrecht. Maßgeblich ist das Angebot.
 
 ---
 
 [Zur Übersicht](../README.de.md) · Weiter: [Alltagspfad](alltagspfad.de.md)
 
-<sub>Die Bilder sind Illustrationen oder Beispielansichten. Alle Personen, Betriebe und Zahlen darin sind erfunden. © 2027 Scalar Logic. Alle Rechte vorbehalten.</sub>
+<sub>Die Bilder sind Illustrationen oder Beispielansichten. Alle Personen, Betriebe und Zahlen darin sind erfunden. Einige der Bilder wurden mit KI erstellt. Texte, Gestaltung und Logo © 2027 Scalar Logic. Eine Lizenz zur Weiterverwendung wird nicht erteilt.</sub>
