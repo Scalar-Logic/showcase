@@ -96,7 +96,7 @@ The federal government, the states and the EU all fund businesses, each with its
 </a>
 </p>
 
-logicOS is the system we run our own studio on. Once a quote is signed, it sets up the project, the briefing and the file store. It also tracks our working hours and checks live client sites every five minutes.
+logicOS is our in-house ERP and workflow system. Once a quote is signed, it sets up the project, the briefing and the file store. It also tracks our working hours and checks live client sites every five minutes.
 
 **[Read more about logicOS](products/logicos.md)**
 

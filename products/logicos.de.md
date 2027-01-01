@@ -2,7 +2,7 @@
 
 # logicOS
 
-Mit logicOS führen wir unser eigenes Studio: Kunden, Angebote, Projekte, Zeiten und Websites an einem Ort.
+logicOS ist unser internes ERP- und Workflow-Programm: Kunden, Angebote, Projekte, Zeiten und Websites an einem Ort.
 
 <p>
 <picture>

@@ -2,7 +2,7 @@
 
 # logicOS
 
-logicOS is the system we run our own studio on: clients, quotes, projects, working hours and websites in one place.
+logicOS is our in-house ERP and workflow system: clients, quotes, projects, working hours and websites in one place.
 
 <p>
 <picture>

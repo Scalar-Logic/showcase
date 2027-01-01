@@ -96,7 +96,7 @@ Zuschusslogic gleicht ein Vorhaben mit dem Katalog der Förderdatenbank des Bund
 </a>
 </p>
 
-Mit logicOS führen wir unser eigenes Studio. Ist ein Angebot unterschrieben, entstehen daraus Projekt, Briefing und Ablage. Das System erfasst außerdem unsere Arbeitszeit und prüft Kundenseiten alle fünf Minuten.
+logicOS ist unser internes ERP- und Workflow-Programm. Ist ein Angebot unterschrieben, entstehen daraus Projekt, Briefing und Ablage. Das System erfasst außerdem unsere Arbeitszeit und prüft Kundenseiten alle fünf Minuten.
 
 **[Mehr über logicOS](products/logicos.de.md)**
 
